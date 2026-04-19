@@ -1,0 +1,49 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0px;
+    padding: 0px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+h2, h6{
+    padding: 0px;
+    margin: 10px;
+}
+.nav{
+    display: flex;
+    align-items: center;
+    padding-left: 10px;
+}
+.btns button{
+      border: none;
+      outline: none;
+      cursor: pointer;
+      padding: 5px ;
+      font-size: 8px;
+      background: none;
+}
+.btns button:hover{
+    text-decoration: underline;
+}
+h2{
+    background-color: black;
+    color: white;
+}
+.sub{
+    background-color: red;
+    color: white;
+}
+.footer{
+    background-color: black;
+    color: white;
+}
+.subBtn, button{
+    background-color: red;
+    border: none;
+    border-radius: 20px;
+}
+#userGuess{
+    border-radius: 5px;
+    height: 20px;
+}
